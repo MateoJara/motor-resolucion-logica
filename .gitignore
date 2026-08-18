@@ -1,0 +1,28 @@
+# Build artifacts
+*.exe
+*.out
+*.o
+*.obj
+*.ilk
+*.pdb
+*.exp
+*.lib
+build/
+bin/
+obj/
+Debug/
+Release/
+x64/
+x86/
+
+# Visual Studio
+.vs/
+*.vcxproj.user
+*.suo
+
+# VS Code
+.vscode/
+
+# OS files
+Thumbs.db
+.DS_Store
